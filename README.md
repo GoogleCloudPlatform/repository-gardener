@@ -1,5 +1,14 @@
 # Repository Gardener
 
+> [!CAUTION]
+> Repository Gardener is unmaintained. Migrate to an alternative. For help, see
+> the alternatives listed below.
+
+## Alternatives
+
+- [Dependabot](https://docs.github.com/en/code-security/concepts/supply-chain-security/dependabot-security-updates)
+- [Renovate](https://www.mend.io/renovate/)
+
 [![Actions Status][gh-actions-badge]][gh-actions]
 
 The repository gardener maintains code samples by running some automatable
